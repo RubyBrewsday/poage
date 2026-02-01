@@ -1,0 +1,12 @@
+{
+  "name": "poage",
+  "version": "1.0.0",
+  "description": "Outputs mike poage rocks",
+  "main": "index.js",
+  "bin": {
+    "poage": "./index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "AGPL-3.0"
+}
