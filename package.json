@@ -1,6 +1,6 @@
 {
   "name": "poage",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Outputs mike poage rocks",
   "main": "index.js",
   "bin": {
