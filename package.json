@@ -1,10 +1,10 @@
 {
   "name": "poage",
-  "version": "1.0.1-rc",
+  "version": "1.0.1",
   "description": "Outputs mike poage rocks",
   "main": "index.js",
   "bin": {
-    "poage": "./index.js"
+    "poage": "index.js"
   },
   "keywords": [],
   "author": "",
